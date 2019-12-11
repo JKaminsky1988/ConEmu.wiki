@@ -1,4 +1,0 @@
-# ConEmu
-
-## settings
-1. 
