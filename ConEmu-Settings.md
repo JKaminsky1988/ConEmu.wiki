@@ -1,6 +1,14 @@
 # ConEmu
 
+## installation
+
+[Awesome Open Source](https://awesomeopensource.com/project/cmderdev/cmder)
+[Dowload page official](https://www.fosshub.com/ConEmu.html)
+[ConEmu Documentation Topics](https://conemu.github.io/en/TableOfContents.html)[joonro/ConEmu-Color-Themes](https://github.com/joonro/ConEmu-Color-Themes)
+[ConEmu first start](https://conemu.github.io/en/SettingsFast.html)
+
 ## settings
+
 1.
  ![основные](https://github.com/JKaminsky1988/ConEmu/blob/master/Screenshot_1.png)
 
